@@ -1,0 +1,31 @@
+import scrollbar from 'tailwind-scrollbar';
+import defaultTheme from 'tailwindcss/defaultTheme';
+
+import forms from '@tailwindcss/forms';
+
+/** @type {import('tailwindcss').Config} */
+export default {
+    darkMode: "class",
+    content: [
+        "./vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php",
+        "./storage/framework/views/*.php",
+        "./resources/views/**/*.blade.php",
+    ],
+
+    theme: {
+        extend: {
+            fontFamily: {
+                sans: ["Figtree", ...defaultTheme.fontFamily.sans],
+            },
+            colors: {
+                primary: "#3b82f6",
+                secondary: "#1e40af",
+                accent: "#f97316",
+                dark: "#1f2937",
+                light: "#f9fafb",
+            },
+        },
+    },
+
+    plugins: [forms, scrollbar],
+};
